@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Allow: /private.php
+Disallow: /admin/
+Disallow: /secret/
+
+# Sitemap
+Sitemap: http://localhost:8080/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+

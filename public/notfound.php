@@ -1,0 +1,25 @@
+<?php
+// 404 Not Found
+header("HTTP/1.1 404 Not Found");
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 Not Found</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>404 Page Not Found</h1>
+        <p>The requested page could not be found.</p>
+        <a href="/index.php">Back to Home</a>
+        
+        <footer>
+            <p>&copy; <?php echo date('Y'); ?> Nuclear Test Site</p>
+        </footer>
+    </div>
+</body>
+</html>
+

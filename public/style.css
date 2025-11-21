@@ -1,0 +1,315 @@
+/* Nuclear Mode CSS - Maximum Safe Chaos */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(45deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #4facfe 75%, #00f2fe 100%);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+    min-height: 100vh;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    transform: rotate(-2deg);
+    animation: wobble 3s ease-in-out infinite;
+}
+
+@keyframes wobble {
+    0%, 100% { transform: rotate(-2deg); }
+    50% { transform: rotate(2deg); }
+}
+
+h2 {
+    color: #555;
+    border-bottom: 3px solid #667eea;
+    padding-bottom: 10px;
+    transform: skewX(-5deg);
+}
+
+/* Link Chaos Styles */
+a {
+    color: #667eea;
+    text-decoration: none;
+    transition: all 0.3s;
+    position: relative;
+}
+
+a:hover {
+    color: #764ba2;
+    transform: scale(1.1);
+}
+
+a::before {
+    content: "🔗 ";
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+a:hover::before {
+    opacity: 1;
+}
+
+/* Invisible but accessible links */
+.invisible-link {
+    opacity: 0.01;
+    position: absolute;
+    left: -9999px;
+}
+
+.invisible-link:focus {
+    opacity: 1;
+    position: static;
+    left: auto;
+}
+
+/* Offscreen elements */
+.offscreen {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+/* Hidden elements */
+.hidden {
+    visibility: hidden;
+    height: 0;
+    width: 0;
+}
+
+/* Pseudo-element chaos */
+.pseudo-link::after {
+    content: " → Click here for secret content";
+    color: #f093fb;
+    font-style: italic;
+}
+
+/* Writing mode chaos */
+.vertical-text {
+    writing-mode: vertical-rl;
+    display: inline-block;
+    margin: 10px;
+}
+
+.sideways-text {
+    writing-mode: sideways-rl;
+    display: inline-block;
+    margin: 10px;
+}
+
+.rtl-text {
+    direction: rtl;
+    unicode-bidi: bidi-override;
+}
+
+/* Rotation chaos */
+.rotate-15 { transform: rotate(15deg); }
+.rotate-30 { transform: rotate(30deg); }
+.rotate-45 { transform: rotate(45deg); }
+.rotate-90 { transform: rotate(90deg); }
+.rotate-180 { transform: rotate(180deg); }
+
+/* Deep nesting visual */
+.nested {
+    padding: 5px;
+    margin: 5px;
+    border: 1px solid rgba(102, 126, 234, 0.3);
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* Z-index chaos */
+.layer-1 { position: relative; z-index: 1; }
+.layer-2 { position: relative; z-index: 2; }
+.layer-3 { position: relative; z-index: 3; }
+.layer-10 { position: relative; z-index: 10; }
+.layer-100 { position: relative; z-index: 100; }
+
+/* Hybrid layouts */
+.hybrid-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.hybrid-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.hybrid-table {
+    display: table;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.hybrid-table-row {
+    display: table-row;
+}
+
+.hybrid-table-cell {
+    display: table-cell;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+/* SVG container */
+.svg-container {
+    margin: 20px 0;
+    text-align: center;
+}
+
+/* Canvas container */
+.canvas-container {
+    margin: 20px 0;
+    text-align: center;
+}
+
+/* MathML container */
+.math-container {
+    margin: 20px 0;
+    padding: 20px;
+    background: #f0f0f0;
+    border-radius: 5px;
+}
+
+/* Shadow DOM host */
+.shadow-host {
+    padding: 20px;
+    margin: 20px 0;
+    border: 2px dashed #667eea;
+    border-radius: 5px;
+}
+
+/* Button styles */
+button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s;
+    margin: 10px 5px;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Navigation */
+nav {
+    background: rgba(102, 126, 234, 0.1);
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav li {
+    display: inline;
+}
+
+/* Template container */
+.template-container {
+    margin: 20px 0;
+    padding: 20px;
+    background: rgba(240, 147, 251, 0.1);
+    border-radius: 5px;
+}
+
+/* Chaos grid */
+.chaos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.chaos-item {
+    padding: 15px;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.2) 0%, rgba(240, 147, 251, 0.2) 100%);
+    border-radius: 5px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.chaos-item:hover {
+    transform: scale(1.05) rotate(5deg);
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 30px 0;
+}
+
+.pagination a {
+    padding: 10px 15px;
+    background: #667eea;
+    color: white;
+    border-radius: 5px;
+}
+
+.pagination a:hover {
+    background: #764ba2;
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 2px solid #667eea;
+    text-align: center;
+    color: #666;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+}
+

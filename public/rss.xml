@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Nuclear Mode Crawler Test Site</title>
+        <link>http://localhost:8080/</link>
+        <description>Maximum complexity crawler testing website with nuclear mode chaos</description>
+        <language>en-us</language>
+        <lastBuildDate>Mon, 01 Jan 2024 00:00:00 GMT</lastBuildDate>
+        <atom:link href="http://localhost:8080/rss.xml" rel="self" type="application/rss+xml"/>
+
+        <item>
+            <title>Nuclear Mode Homepage</title>
+            <link>http://localhost:8080/index.php</link>
+            <description>Full nuclear mode with all chaos features activated</description>
+            <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+            <guid>http://localhost:8080/index.php</guid>
+        </item>
+
+        <item>
+            <title>Canonical Test Page</title>
+            <link>http://localhost:8080/canonical-test.php</link>
+            <description>Testing conflicting canonical tags</description>
+            <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+            <guid>http://localhost:8080/canonical-test.php</guid>
+        </item>
+
+        <item>
+            <title>Hidden Elements Test</title>
+            <link>http://localhost:8080/hidden.php</link>
+            <description>Testing various hidden element techniques</description>
+            <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+            <guid>http://localhost:8080/hidden.php</guid>
+        </item>
+
+        <item>
+            <title>SVG Link Test</title>
+            <link>http://localhost:8080/svg-link.php</link>
+            <description>Testing links embedded in SVG elements</description>
+            <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+            <guid>http://localhost:8080/svg-link.php</guid>
+        </item>
+
+        <item>
+            <title>Canvas Secret Page</title>
+            <link>http://localhost:8080/canvas-secret.php</link>
+            <description>Testing canvas-drawn clickable links</description>
+            <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+            <guid>http://localhost:8080/canvas-secret.php</guid>
+        </item>
+
+        <item>
+            <title>MathML Link Test</title>
+            <link>http://localhost:8080/math-link.php</link>
+            <description>Testing links embedded in mathematical notation</description>
+            <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+            <guid>http://localhost:8080/math-link.php</guid>
+        </item>
+
+        <item>
+            <title>RTL Test Page</title>
+            <link>http://localhost:8080/rtl-test.php</link>
+            <description>Testing right-to-left text direction</description>
+            <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+            <guid>http://localhost:8080/rtl-test.php</guid>
+        </item>
+
+        <item>
+            <title>Hybrid Layout 1</title>
+            <link>http://localhost:8080/hybrid1.php</link>
+            <description>Mixed layout techniques with Grid, Flex, and Table</description>
+            <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+            <guid>http://localhost:8080/hybrid1.php</guid>
+        </item>
+
+        <item>
+            <title>Hybrid Layout 2</title>
+            <link>http://localhost:8080/hybrid2.php</link>
+            <description>Another page with mixed layout chaos</description>
+            <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+            <guid>http://localhost:8080/hybrid2.php</guid>
+        </item>
+
+        <item>
+            <title>Pagination Test</title>
+            <link>http://localhost:8080/pagination/page1.php</link>
+            <description>Testing crawler pagination handling</description>
+            <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+            <guid>http://localhost:8080/pagination/page1.php</guid>
+        </item>
+    </channel>
+</rss>
+
